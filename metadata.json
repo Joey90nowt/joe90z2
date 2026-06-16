@@ -1,0 +1,6 @@
+{
+  "name": "Joe90z",
+  "description": "Official website and music portfolio of Joe90z - London-based electronic music DJ, producer, mixing and mastering engineer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
